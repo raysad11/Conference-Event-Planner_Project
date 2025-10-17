@@ -29,7 +29,7 @@ export const avSlice = createSlice({
   },
 
   {
-      img: "https://pixabay.com/images/download/signpost-235079_640.jpg",
+      img: "https://cartridgesdirect.com.au/product_images/uploaded_images/printer-types-inkjet-printers.jpg",
       name: "Signage",
       cost: 80,
       quantity: 0,

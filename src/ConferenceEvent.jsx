@@ -25,7 +25,7 @@ const ConferenceEvent = () => {
   };
 
   const handleAddToCart = (index) => {
-    if (venueItems[index].name === "Auditorium Hall (Capacity:200)" && venueItems[index].quantity >= 3) {
+    if (venueItems[index].name === "Auditorium Hall (Capacity:500)" && venueItems[index].quantity >= 3) {
       return;
     }
     dispatch(incrementQuantity(index));
@@ -166,12 +166,12 @@ const ConferenceEvent = () => {
   return (
     <>
       <navbar className="navbar_event_conference">
-        <div className="company_logo">Conference Expense Planner</div>
+        <div className="company_logo">Conference Event Planner</div>
         <div className="left_navbar">
           <div className="nav_links">
-            <a href="#venue" onClick={() => navigateToProducts("#venue")} >Venue</a>
-            <a href="#addons" onClick={() => navigateToProducts('#addons')}>Add-ons</a>
-            <a href="#meals" onClick={() => navigateToProducts('#meals')}>Meals</a>
+            <a href="#venue" onClick={() => navigateToProducts("#venue")} >Venues Selection</a>
+            <a href="#addons" onClick={() => navigateToProducts('#addons')}>Add-ons Selection</a>
+            <a href="#meals" onClick={() => navigateToProducts('#meals')}>Meals Seelection</a>
           </div>
           <button className="details_button" onClick={() => setShowItems(!showItems)}>
             Show Details
@@ -279,7 +279,7 @@ const ConferenceEvent = () => {
 
                 <div className="text">
 
-                  <h1>Meals Selection</h1>
+                  <h1>Select your Meals</h1>
                 </div>
 
                 <div className="input-container venue_selection">
